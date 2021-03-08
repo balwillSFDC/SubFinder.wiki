@@ -1,5 +1,12 @@
-Sample Function Outputs
-getAllDataExtensions()
+<span style="color: red; font-size:36px;">WARNING: WIP</span>
+
+# Welcome to Subscriber Finder 
+Subscriber Finder is a Salesforce Marketing Cloud app that allows you to, you guessed it, find your subscribers! If you've ever had administrative responsibilities in Marketing Cloud, one of your very valid fears might be being asked one day "Hey can you find this Subscriber for me?". This is not a simple question to answer in SFMC. Why? Because a Subsciber's data can live in any number of Data Extensions. Now, if you had a stellar Contact Model built in your instance, you may be able to pull 90% of the info in Contact Builder. But, very rarely do you have have all of your data extensions related into your Contact Model. Most of the times, you'll have data extensions sitting in some sub-folders that were used for short-term campaigns. The simplest route - use Subscriber Finder to find 100% of your Subscriber's info in your org. Never be afraid of losing your Subscribers' info again.
+
+## Sample Function Outputs
+
+* ### getAllDataExtensions()
+```javascript
 // SAMPLE OUTPUT
     {
         Client: { ID: '523005765' },
@@ -21,7 +28,10 @@ getAllDataExtensions()
         CategoryID: '1651781',
         Status: 'None'
     }
-getAllDataExtensionColumns(dataExtensionObject)
+```
+
+* ### getAllDataExtensionColumns(dataExtensionObject)
+```javascript
     // RESULT EXAMPLE
     [
         // This is just 1 column
@@ -42,7 +52,10 @@ getAllDataExtensionColumns(dataExtensionObject)
         }
     ]
     
-getMatchingDataExtensionRows(dataExtensionObject, columnName, valueToMatch)
+```
+
+* ### getMatchingDataExtensionRows(dataExtensionObject, columnName, valueToMatch)
+```javascript
     // SAMPLE RESULT
     // It returns a rowset with an array of Column Name and Value objects 
     [
@@ -63,3 +76,4 @@ getMatchingDataExtensionRows(dataExtensionObject, columnName, valueToMatch)
           { Name: 'Active', Value: 'True' }
         ]
     ]
+```
