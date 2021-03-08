@@ -1,6 +1,8 @@
 ## Sample Function Outputs
 
 * ### getAllDataExtensions()
+Returns an Array of all data extensions. It only returns all data extensions for the business unit
+
 ```javascript
 // SAMPLE OUTPUT
     {
