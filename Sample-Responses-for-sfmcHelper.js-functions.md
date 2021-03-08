@@ -75,3 +75,225 @@ Subscriber Finder is a Salesforce Marketing Cloud app that allows you to, you gu
         ]
     ]
 ```
+
+* ### findSubscriber(input)
+```
+{
+    subscriberInfo: [
+      {
+        Client: {
+          ID: '523005765'
+        },
+        PartnerKey: '',
+        CreatedDate: '2021-02-08T12:10:00',
+        ID: '1285778568',
+        ObjectID: '',
+        EmailAddress: 'balwill@salesforce.com',
+        Attributes: [
+          {
+            Name: 'First Name',
+            Value: ''
+          },
+          {
+            Name: 'Last Name',
+            Value: ''
+          }
+        ],
+        SubscriberKey: '00Q4S000002EZP4UAO',
+        Status: 'Active'
+      }
+    ],
+    dataExtensionResults: [
+      {
+        dataExtension: {
+          Client: {
+            ID: '523005765'
+          },
+          PartnerKey: '',
+          CreatedDate: '2021-01-28T09:51:52.033',
+          ModifiedDate: '2021-01-28T09:51:52.033',
+          ObjectID: '7a5f39bb-8061-eb11-a2f1-1402ec938de9',
+          CustomerKey: 'User_Salesforce',
+          IsPlatformObject: 'false',
+          Name: 'User_Salesforce',
+          Description: '',
+          IsSendable: 'true',
+          IsTestable: 'true',
+          SendableDataExtensionField: {
+            PartnerKey: '',
+            ObjectID: '',
+            Name: '_ContactKey'
+          },
+          SendableSubscriberField: {
+            Name: '_SubscriberKey'
+          },
+          DataRetentionPeriodUnitOfMeasure: '0',
+          RowBasedRetention: 'false',
+          ResetRetentionPeriodOnImport: 'false',
+          DeleteAtEndOfRetentionPeriod: 'false',
+          RetainUntil: '',
+          CategoryID: '1693962',
+          Status: 'None'
+        },
+        column: {
+          Client: {
+            ID: '523005765'
+          },
+          PartnerKey: '',
+          CreatedDate: '2021-01-28T09:51:52.033',
+          ModifiedDate: '2021-01-28T09:51:52.033',
+          ObjectID: '815f39bb-8061-eb11-a2f1-1402ec938de9',
+          CustomerKey: '[User_Salesforce].[Email]',
+          Name: 'Email',
+          Scale: '0',
+          DefaultValue: '',
+          MaxLength: '128',
+          IsRequired: 'false',
+          Ordinal: '7',
+          IsPrimaryKey: 'false',
+          FieldType: 'EmailAddress'
+        },
+        matchingRows: [
+          {
+            _ContactKey: '0054S000000MwxpQAC',
+            AccountId: '',
+            CallCenterId: '',
+            ContactId: '',
+            CreatedById: '0054S000000MwxpQAC',
+            DelegatedApproverId: '',
+            Email: 'balwill@salesforce.com',
+            Id: '0054S000000MwxpQAC',
+            IndividualId: '',
+            LastModifiedById: '0054S000000MwxpQAC',
+            ManagerId: '',
+            Name: 'Henry Humana',
+            ProfileId: '00e4S000000KNNWQA4',
+            UserRoleId: ''
+          }
+        ],
+        folderPath: 'Synchronized Data Extensions'
+      },
+      {
+        dataExtension: {
+          Client: {
+            ID: '523005765'
+          },
+          PartnerKey: '',
+          CreatedDate: '2021-02-03T08:04:40.913',
+          ModifiedDate: '2021-02-03T08:44:01.07',
+          ObjectID: '7472e6be-2866-eb11-a2f1-1402ec938de9',
+          CustomerKey: '521E2B13-3213-4C9E-970B-DB1B3729E902',
+          IsPlatformObject: 'false',
+          Name: 'Subscriber',
+          Description: '',
+          IsSendable: 'false',
+          IsTestable: 'false',
+          RowBasedRetention: 'false',
+          ResetRetentionPeriodOnImport: 'false',
+          DeleteAtEndOfRetentionPeriod: 'false',
+          RetainUntil: '',
+          CategoryID: '1695723',
+          Status: 'None'
+        },
+        column: {
+          Client: {
+            ID: '523005765'
+          },
+          PartnerKey: '',
+          CreatedDate: '2021-02-03T08:04:40.96',
+          ModifiedDate: '2021-02-03T08:44:01.087',
+          ObjectID: '8681220c-e642-4eef-acd2-8286666df621',
+          CustomerKey: '[521E2B13-3213-4C9E-970B-DB1B3729E902].[EmailAddress]',
+          Name: 'EmailAddress',
+          Scale: '0',
+          DefaultValue: '',
+          MaxLength: '254',
+          IsRequired: 'true',
+          Ordinal: '5',
+          IsPrimaryKey: 'false',
+          FieldType: 'EmailAddress'
+        },
+        matchingRows: [
+          {
+            DateUndeliverable: '',
+            DateJoined: '2/8/2021 12:10:00 PM',
+            BounceCount: '0',
+            SubscriberID: '1285778568',
+            Status: 'active',
+            SubscriberKey: '00Q4S000002EZP4UAO',
+            EmailAddress: 'balwill@salesforce.com',
+            Locale: '',
+            DateUnsubscribed: '',
+            Domain: 'salesforce.com',
+            SubscriberType: 'ExactTarget'
+          }
+        ],
+        folderPath: 'Data Extensions > 0 - System > 0.1 - Dataviews > 0.1.3 - System'
+      },
+      {
+        dataExtension: {
+          Client: {
+            ID: '523005765'
+          },
+          PartnerKey: '',
+          CreatedDate: '2021-02-08T11:11:45.013',
+          ModifiedDate: '2021-02-08T11:49:54',
+          ObjectID: 'c2d984b2-306a-eb11-a2f1-1402ec938de9',
+          CustomerKey: '9F65DB8B-F7D7-45EB-B73A-E0304B830EB0',
+          IsPlatformObject: 'false',
+          Name: '2_1_1_Master_Emails',
+          Description: '',
+          IsSendable: 'true',
+          IsTestable: 'false',
+          SendableDataExtensionField: {
+            PartnerKey: '',
+            ObjectID: '',
+            Name: 'subscriberKey'
+          },
+          SendableSubscriberField: {
+            Name: '_SubscriberKey'
+          },
+          RowBasedRetention: 'false',
+          ResetRetentionPeriodOnImport: 'false',
+          DeleteAtEndOfRetentionPeriod: 'false',
+          RetainUntil: '',
+          CategoryID: '1697783',
+          Status: 'None'
+        },
+        column: {
+          Client: {
+            ID: '523005765'
+          },
+          PartnerKey: '',
+          CreatedDate: '2021-02-08T11:11:45.03',
+          ModifiedDate: '2021-02-08T11:12:00.513',
+          ObjectID: 'decf357b-e2b9-48dc-83d6-9fb3cf415b33',
+          CustomerKey: '[9F65DB8B-F7D7-45EB-B73A-E0304B830EB0].[Email]',
+          Name: 'Email',
+          Scale: '0',
+          DefaultValue: '',
+          MaxLength: '254',
+          IsRequired: 'true',
+          Ordinal: '1',
+          IsPrimaryKey: 'false',
+          FieldType: 'EmailAddress'
+        },
+        matchingRows: [
+          {
+            Email: 'balwill@salesforce.com',
+            subscriberKey: '00Q4S000002EZIsUAO'
+          },
+          {
+            Email: 'balwill@salesforce.com',
+            subscriberKey: '00Q4S000002EZNNUA4'
+          },
+          {
+            Email: 'balwill@salesforce.com',
+            subscriberKey: '00Q4S000002EZP4UAO'
+          }
+        ],
+        folderPath: 'Data Extensions > 2 - Campaigns > 2.1 - Commercial > 2.1.1 - New Lead Journey'
+      }
+    ]
+  }
+```
