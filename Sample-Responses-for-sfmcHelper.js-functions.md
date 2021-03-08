@@ -77,7 +77,7 @@ Subscriber Finder is a Salesforce Marketing Cloud app that allows you to, you gu
 ```
 
 * ### findSubscriber(input)
-```
+```javascript
 {
     subscriberInfo: [
       {
