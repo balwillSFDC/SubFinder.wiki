@@ -1,7 +1,8 @@
 ### App Screen
-![Imgur](https://imgur.com/X5ZxHPp)
+<img src="https://imgur.com/X5ZxHPp.png" />
 
 ### Loading Result
 
-
 ### Rendered Results 
+<img src="https://imgur.com/a/BcLDVKV.png" />
+
