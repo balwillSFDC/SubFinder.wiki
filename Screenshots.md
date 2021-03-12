@@ -1,5 +1,5 @@
 ### App Screen
-[Imgur](https://imgur.com/X5ZxHPp)
+![Imgur](https://imgur.com/X5ZxHPp)
 
 ### Loading Result
 
