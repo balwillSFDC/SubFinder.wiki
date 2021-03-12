@@ -1,8 +1,5 @@
 ### App Screen
-![App Screen](https://imgur.com/a/c82IeGb)
-
+![Image Alt](https://github.com/Username/Repository-Name/raw/master/Directory-Inside-Repository/image.png)
 ### Loading Result
-![Loading Result](https://imgur.com/a/6SZpJJd)
 
 ### Rendered Results 
-![https://imgur.com/a/BcLDVKV](Rendered Results)
