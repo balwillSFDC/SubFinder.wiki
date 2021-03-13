@@ -16,7 +16,7 @@
 * Click Save
 
 ### Step 2 - Deploy to Heroku 
-* For your convenience, you can deploy to Heroku by simply clicking the button below:
+* You can deploy to Heroku by simply clicking the button below:
 _NOTE: It's recommended to right click the button and select "open in new tab" so you can continue following along on this page_ <br>
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 * Define your App name (this can be anything since the name only displays in Heroku)
